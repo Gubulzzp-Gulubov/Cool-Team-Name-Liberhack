@@ -1,0 +1,41 @@
+.sign-up{
+background-color: rgb(146, 0, 0);
+width: 560px;
+height: 750px;
+margin-left: 250px;
+color: aliceblue;
+float: left;
+}
+
+input[type="firstname"] {
+    margin-left: 270px;
+}
+input[type="lastname"] {
+    margin-left: 270px;
+}
+input[type="username"] {
+    margin-left: 270px;
+}
+input[type="password"] {
+    margin-left: 270px;
+}
+
+input[type="email"] {
+    margin-left: 270px;
+}
+
+.img{
+    float: right;
+    height: 750px;
+}
+h1{
+    margin-left: 50px;
+    margin-bottom: 25px;
+}
+
+h2{
+    margin-left: 150px;
+     margin-top: 50px;
+     
+}
+
