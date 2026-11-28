@@ -1,57 +1,62 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Search</title>
-     <link rel="stylesheet" href="search.css">
-     <link rel="stylesheet" href="style1.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search Page</title>
+  
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="./css/search.css">
 </head>
 <body>
 
-    <div class="topnav">
-  <a class="active" href="index.html">Home</a>
-  <a href="profile.html">Profile</a>
-  <a href="search.html">Search</a>
-  <a href="about-us.html">About us</a>
-</div>
- <div class="sidebar">
-  <a class="active" href="index.html">Home</a>
-  <a href="  ">Paintings</a>
-  <a href="  ">Handmade stuff</a>
-  <a href="  ">Skills</a>
-  <a href="  ">Tutorials</a>
-  <a href=" ">Basket</a>
-  <a href="post.html">Post something</a>
-
-</div>
-<script src="search.js"></script>
-
-     <div class="search-container">
-    <h2>Search</h2>
-    
-    
-    <input type="search" id="searchInput" placeholder="Searching by key words...">
-
-   
-    <ul id="itemList">
-      <li class="item">Home</li>
-      <li class="item">Profile</li>
-      <li class="item">About us</li>
-      <li class="item">Tools</li>
-      <li class="item">Skills</li>
-      <li class="item">Paintings</li>
-      <li class="item">Handmade stuff</li>
-
-    </ul>
-
-    
-    <p id="noResults" style="display: none;">There are no results.</p>
-  </div>
+  
+  <header class="navbar">
+    <nav class="nav-links">
+      <a href="profile.html">Profile</a>
+      <a href="search.html">Search</a>
+    </nav>
+    <div class="logo-box">
+      <img src="./images/rabbit-logo.png" alt="">
+      <span class="rabbit-icon"></span>
+    </div>
+  </header>
 
   
-  
+  <main class="page-wrapper">
+    
+ 
+    <section class="search-panel">
+      <h1>What are you searching for?</h1>
 
+      <div class="search-bar-container">
+        <input type="text" id="searchInput" placeholder="Search..." aria-label="Search">
+      </div>
 
+    
+      <div class="categories-grid">
+        
+        
+        <div class="category-column">
+          <h2>Rent</h2>
+          <button class="pill-btn" data-category="Clothes">CLOTHES</button>
+          <button class="pill-btn" data-category="Art Tools">ART TOOLS</button>
+        </div>
+
+        
+        <div class="category-column">
+          <h2>Service</h2>
+         
+          <button class="pill-btn" data-category="Tattoos">TATTOOS</button>
+          <button class="pill-btn" data-category="Hair">HAIR</button>
+        </div>
+
+      </div>
+       <div id="resultsContainer" class="results-grid"></div>
+    </section>
+
+  </main>
+
+  <script src="search.js"></script>
 </body>
 </html>
