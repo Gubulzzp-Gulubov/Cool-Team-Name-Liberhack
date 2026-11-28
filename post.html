@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style1.css">
+    <link rel="stylesheet" href="post.css">
+</head>
+<body>
+    <div class="topnav">
+  <a class="active" href="index.html">Home</a>
+  <a href="profile.html">Profile</a>
+  <a href="search.html">Search</a>
+  <a href="about-us.html">About us</a>
+</div>
+ <div class="sidebar">
+  <a class="active" href="index.html">Home</a>
+  <a href="  ">Paintings</a>
+  <a href="  ">Handmade stuff</a>
+  <a href="  ">Skills</a>
+  <a href="  ">Tutorials</a>
+  <a href=" ">Basket</a>
+  <a href="post.html">Post something</a>
+
+</div>
+
+<!-- Post Creation Form -->
+  <div class="post-creator">
+    <h3>Create a Post</h3>
+    <input type="text" id="postTitle" placeholder="Post Title" required>
+    <textarea id="postDesc" placeholder="Write your description..." rows="4"></textarea>
+    
+    <!-- Photo Upload Input -->
+    <label for="postImage" class="file-upload-label">
+      <span>Add a Photo (optional)</span>
+      <input type="file" id="postImage" accept="image/*">
+    </label>
+    
+    <!-- Live Image Preview before posting -->
+    <div id="imagePreviewContainer" class="preview-container hidden">
+      <img id="imagePreview" src="" alt="Preview">
+      <button type="button" id="removeImgBtn" class="remove-img-btn">&times</button>
+    </div>
+
+    <button type="button" id="publishBtn" class="btn-cta full-width">Publish Post</button>
+  </div>
+
+  <!-- Feed Container -->
+  <div id="feed" class="feed-container"></div>
+
+
+
+  <script src="post.js"></script>
+
+
+
+</body>
+</html>
