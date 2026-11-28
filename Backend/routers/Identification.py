@@ -1,16 +1,11 @@
-from pydantic import BaseModel, EmailStr
 from fastapi import FastAPI
+from fastapi import APIRouter, Depends, HTTPException
+from sqlalchemy.orm import Session
+from database import SessionLocal
+from Models.Users import User
+from Schemas.Users import UserCreate, UserResponse
 
 app = FastAPI()
-
-class User(BaseModel):
-    id : int
-    username: str
-    email: EmailStr
-    password : str
-    tags_offers: str
-    tags_interests : str
-
 
 @app.post("/users")
 def create_user(user: User):
@@ -25,6 +20,6 @@ def create_user(user: User):
 @app.post("/login")
 def login_user(email:EmailStr, password: str):
     return {
-        ...
+        
     }
 
