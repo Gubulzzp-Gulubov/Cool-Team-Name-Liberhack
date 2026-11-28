@@ -1,5 +1,4 @@
-from sqlalchemy import ForeignKey, Column, Integer, String, Text
-from sqlalchemy.orm import Mapped, mapped_column, relationship
+from sqlalchemy import Column, Integer, String, Text
 from database import Base
 
 class User(Base):

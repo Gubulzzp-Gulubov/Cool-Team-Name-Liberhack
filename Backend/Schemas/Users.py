@@ -18,6 +18,3 @@ class UserResponse(BaseModel):
     id: int
     username: str
     email: EmailStr
-
-#да направя за постовете
-

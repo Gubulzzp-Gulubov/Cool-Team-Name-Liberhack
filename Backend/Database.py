@@ -8,3 +8,5 @@ Session = sessionmaker(autocommit=False, autoflush=False, bind=engine) #функ
 class Base(DeclarativeBase):
     pass
 
+class SessionLocal:
+    pass

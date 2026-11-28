@@ -1,9 +1,9 @@
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
-
 from Database import SessionLocal
 from Models.Users import User
 from Schemas.Users import UserCreate
+from security import hash_password
 
 router = APIRouter()
 
@@ -34,7 +34,7 @@ def create_user(
     new_user = User(
         username=user.username,
         email=user.email,
-        password_hash=hash_password(user.password),
+        password_hash=hash_password(User.password),
         tags_offers=user.tags_offers,
         tags_interests=user.tags_interests
     )
