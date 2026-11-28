@@ -4,25 +4,57 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sign up</title>
-     <link rel="stylesheet" href="./css/sign.css">
+     <!--<link rel="stylesheet" href="./css/sign.css"> -->
 </head>
+
 <body>
-    <img src="./images/sign.png" alt="">
-    <div class="sign-up">
+   
+    <div class="form-header">
      <h1>Get started</h1>
-<h2>First Name</h2>
-<input type="firstname" placeholder="Enter first name" name="firstname" required>
-<h2>Last Name</h2>
-<input type="lastname" placeholder="Enter last name" name="lastname" required>
-<h2>Username </h2>
-<input type="username" placeholder="Enter username" name="username" required>
-<h2>Email</h2>
-<input type="email" placeholder="Enter email" name="email" required>
-<h2>Password</h2>
-<input type="password" placeholder="Enter Password" name="psw" required>
-<h3>Have an account?</h3>
-<a href="login.html">Log in</a>
+</div>
+<form class="form-box"> 
+    <!--<div class="input-group">
+        <input type="firstname" id="firstname" class="input-field" placeholder=""  required>
+        <label for="firstname" class="floating-label">First Name</label>
+    </div>-->
+    <div class="input-group">
+        <input type="email" id="email" class="input-field" placeholder=""  required>
+        <label for="email" class="floating-label">Email</label>
+    </div>
+    <div class="input-group">
+        <input type="password" id="password" class="input-field" placeholder=""  required>
+        <label for="password" class="floating-label">Password</label>
+        <div class="eye-icon">
+            p
+        </div>
+    </div>
+    <div class="input-group checkbox-group">
+        <div class="form-col remember-me">
+            <input type="checkbox" id="remember-me-checkbox" class="checkbox-field">
+            <label for="remember-me-checkbox">Remember me</label>
+        </div>
+        <div class="form-col">
+            <a href="#" class="form-link">Forgor password</a>
+        </div>
+    </div>
+    <button type="submit" class="form-btn form-btn--submit">Sign in</button>
+    
+</form>
+<div class="form-divider">
+    <p>Or</p>
+</div>
+<div class="form-bottom">
+    <div class="form-socials">
+        <button class="form-btn form-btn--social">
+            <img src="../images/google.svg" class="btn-icon" alt="social icon">
+        </button>
+    </div>
+    <p>Don't have an account? <a href="#" class="form-link">Sign up</a></p>
+</div>
+
 
 </div>
+
+
 </body>
 </html>

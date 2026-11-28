@@ -1,4 +1,6 @@
 
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&display=swap');
+
 @font-face {
   font-family: Lath; 
   src: url(./fonts/Awesome-Lathusca.ttf);
@@ -22,7 +24,6 @@ body {
     background-size: 1200px 500px;
     background-color: #000000;
     padding-bottom: 125px;
-    
 }
 
 

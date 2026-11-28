@@ -1,11 +1,18 @@
-.sign-up{
+body{
+    background-image: url("../images/bgSign.jpg");
+    background-repeat: no-repeat;
+    background-size: 100%;
+  
+}
+
+/*.sign-up{
 background-color: rgb(146, 0, 0);
 width: 560px;
 height: 750px;
 margin-left: 250px;
 color: aliceblue;
 float: left;
-}
+}*/
 
 input[type="firstname"] {
     margin-left: 270px;
@@ -24,10 +31,7 @@ input[type="email"] {
     margin-left: 270px;
 }
 
-.img{
-    float: right;
-    height: 750px;
-}
+
 h1{
     margin-left: 50px;
     margin-bottom: 25px;
