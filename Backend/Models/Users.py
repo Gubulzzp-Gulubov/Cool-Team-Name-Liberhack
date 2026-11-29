@@ -8,7 +8,6 @@ class User(Base):
     username = Column(String, unique=True, index=True)
     email = Column(String, unique=True, index=True)
     password_hash = Column(String)
-    tags_offers = Column(String)
-    tags_interests = Column(String)
-
-
+    first_name = Column(String)
+    last_name = Column(String)
+    points = Column(Integer, default=0)
