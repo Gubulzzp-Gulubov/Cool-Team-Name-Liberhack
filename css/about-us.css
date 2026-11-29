@@ -1,0 +1,52 @@
+body {
+  background-color: #fbf7ed; 
+  font-family: 'Montserrat', sans-serif;
+  color: #1e1e1e;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  height: 75px;
+  padding-right: 40px;
+  position: relative;
+}
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+  margin-right: 110px; 
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #1e1e1e;
+  font-weight: 800;
+  font-size: 15px;
+}
+
+
+
+.logo-box img {
+  width: 65%;
+  height: auto;
+}
+
+
+.profile-banner {
+  background-color: #2c2c2c; 
+  padding: 50px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  min-height: 480px;
+}
+.about{
+    margin-left: 300px;
+    margin-bottom: 200px;
+    font-family: 'Montserrat', sans-serif;
+    color: white;
+}

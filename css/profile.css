@@ -1,4 +1,156 @@
-body{
-    background-color: rgb(51, 48, 48);
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #fbf7ed; 
+  font-family: 'Montserrat', sans-serif;
+  color: #1e1e1e;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  height: 75px;
+  padding-right: 40px;
+  position: relative;
+}
+
+.nav-links {
+  display: flex;
+  gap: 35px;
+  margin-right: 110px; 
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #1e1e1e;
+  font-weight: 800;
+  font-size: 15px;
+}
+
+
+
+.logo-box img {
+  width: 65%;
+  height: auto;
+}
+
+
+.profile-banner {
+  background-color: #2c2c2c; 
+  padding: 50px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  min-height: 480px;
+}
+
+
+.profile-details {
+  flex: 1;
+  max-width: 650px;
+}
+
+.profile-title {
+  font-family: 'Cinzel Decorative', serif; 
+  color: #fbf7ed;
+  font-size: 2.3rem;
+  letter-spacing: 1px;
+  margin-bottom: 30px;
+}
+
+.section {
+  margin-bottom: 35px;
+  padding-left: 25px;
+}
+
+.section-heading {
+  color: #e66a15; 
+  font-size: 15re;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.offers-columns {
+  display: flex;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.sub-column {
+  flex: 1;
+  min-width: 220px;
+}
+
+.sub-heading {
+  color: #f3c64f; 
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-bottom: 14px;
+  padding-left: 15px;
+}
+
+
+.tag-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.pill {
+  background-color: #fbf7ed;
+  color: #161616;
+  padding: 10px 22px;
+  border-radius: 999px; 
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  display: inline-block;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.pill:hover {
+  transform: scale(1.04);
+}
+
+.pill-small {
+  padding: 10px 16px;
+}
+
+
+.profile-graphic {
+  flex: 0 0 38%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.profile-graphic img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin-bottom: 25px;
+}
+
+
+@media (max-width: 850px) {
+  .profile-banner {
+    flex-direction: column;
+    text-align: left;
+  }
+  .profile-graphic {
+    width: 70%;
+    margin-top: 20px;
+  }
 }
 
