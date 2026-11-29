@@ -1,37 +1,169 @@
-.login{
-background-color: rgb(146, 0, 0);
-width: 560px;
-height: 750px;
-margin-left: 250px;
-color: aliceblue;
-float: left;
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-input[type="username"] {
-    margin-left: 270px;
-}
-input[type="password"] {
-    margin-left: 270px;
-    
-}
-
-
-.img{
-    float: right;
-    height: 750px;
-}
-h1{
-    margin-left: 50px;
-     
+body {
+    background-image: url("../images/bgSign.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top left;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: #fff9ef;
 }
 
-h2{
-    margin-left: 150px;
-    margin-top: 50px;
-    
+.container {
+    display: flex;
+    align-items: center; /* Vertically centers the form block */
+    min-height: 100vh;
+    width: 100%;
 }
 
-.login a {
-    color: black;
-    
+/* Positioned to sit directly inside the red column of bgSign.jpg */
+.form-container {
+    margin-left: 13.5%; /* Offsets past the cream strip on the far left */
+    width: 48.5%;       /* Matches the width of the red column */
+    max-width: 650px;
+    padding: 40px 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.form-header h1 {
+    font-size: 48px;
+    font-family: 'Alfa Slab One', serif;
+    color: #fff9ef;
+    font-weight: 400;
+    letter-spacing: 1px;
+    margin-bottom: 35px;
+}
+
+.form-box {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+/* Side-by-side label and input layout matching your image */
+.input-group {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.input-label {
+    width: 35%;
+    font-weight: bold;
+    font-size: 16px;
+    line-height: 1.3;
+    color: #fff9ef;
+}
+
+.input-field,
+.password-wrapper {
+    width: 65%;
+}
+
+.input-field {
+    height: 36px;
+    padding: 0 12px;
+    border: none;
+    border-radius: 2px;
+    background-color: #fff9ef;
+    color: #333;
+    outline: none;
+    font-size: 15px;
+}
+
+.password-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.password-wrapper .input-field {
+    width: 100%;
+    padding-right: 35px;
+}
+
+.eye-icon {
+    position: absolute;
+    right: 10px;
+    color: #555;
+    cursor: pointer;
+    user-select: none;
+}
+
+/* Checkbox & Forgot Password row */
+.checkbox-group {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.form-link {
+    color: #fff9ef;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* Submit Button */
+.form-btn--submit {
+    height: 40px;
+    background-color: #fff9ef;
+    color: #8b2323;
+    font-weight: bold;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 5px;
+    transition: opacity 0.2s;
+}
+
+.form-btn--submit:hover {
+    opacity: 0.9;
+}
+
+/* Divider & Bottom Section */
+.form-divider {
+    text-align: center;
+    margin: 18px 0;
+    font-size: 14px;
+}
+
+.form-bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    font-size: 15px;
+}
+
+.form-btn--social {
+    background: #fff9ef;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.btn-icon {
+    width: 20px;
+    height: 20px;
 }
